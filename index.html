@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    .timeline {
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      margin: 30px;
+      padding-left: 30px;
+      border-left: 2px solid Black;
+    }
+
+    .event {
+      margin: 10px 0;
+      position: relative;
+    }
+
+    .event::before {
+      content: "";
+      position: absolute;
+      left: -20px;
+      top: 0;
+      width: 15px;
+      height: 15px;
+      background-color: blue;
+      border-radius: 50%;
+    }
+  </style>
+</head>
+<body>
+  
+  <div class="timeline">
+    <div class="event">Finishing School - 2021</div>
+    <div class="event">Under Graduated - 2024</div>
+    <div class="event">Post Graduated - 2026</div>
+  </div>
+
+</body>
+</html>
